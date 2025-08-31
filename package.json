@@ -1,0 +1,30 @@
+{
+  "name": "task-manager-flux-redux",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Task Management app demonstrating Flux one-way data flow and Redux. Submission optimized for <15MB.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "echo \"No tests yet - run 'npm run dev' to test manually\""
+  },
+  "keywords": ["react", "redux", "flux", "todo", "assignment"],
+  "license": "MIT",
+  "dependencies": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "react-redux": "8.1.3",
+    "redux": "4.2.1"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.5",
+    "@types/react-dom": "18.3.0",
+    "eslint": "8.57.0",
+    "@typescript-eslint/eslint-plugin": "7.18.0",
+    "@typescript-eslint/parser": "7.18.0",
+    "typescript": "5.5.4",
+    "vite": "5.4.3",
+    "@vitejs/plugin-react": "4.3.1"
+  }
+}
